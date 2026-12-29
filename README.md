@@ -1,2 +1,50 @@
 # TiviNova
-TiviNova skin for Enigma2 - HD, Full HD and WQHD with TiviNova Studio
+
+A skin for Enigma2 receivers by **OpesBoy**, with its own designer: TiviNova Studio.
+HD, Full HD and WQHD. Python 2 and Python 3.
+
+## Install
+
+```
+wget -qO /tmp/tivinova.sh https://raw.githubusercontent.com/opesboy/TiviNova/main/install.sh && sh /tmp/tivinova.sh
+```
+
+The script picks the package for the receiver: `.ipk` (opkg) or `.deb` (dpkg).
+
+Then choose **TiviNova** in the skin settings of the receiver and restart the GUI.
+
+## Features
+
+- **TiviNova Studio**: choose every part of the skin with a preview
+  - 14 info bars, 11 channel lists, 4 menus, 7 plugin browsers, 6 detail screens, 5 volume displays
+  - 5 Arabic and 6 English fonts, colours, clocks, live TV window
+  - save your own designs
+- **Movies & Series on TV**: what is on now and in the coming days on your bouquet, with pictures, rating and search in the guide
+- Repeats, record timers for one programme or a whole series, recordings with posters
+- Posters, backdrops and title logos for the programmes of the guide, Arabic and English
+- Pictures of their own for sports and Holy Quran channels
+- Trailers (with TiviMate E2)
+- Weather and a skin for the front display
+- Online update from inside the skin
+- Interface in English and Arabic
+
+## Images
+
+OpenATV, OpenPLi, OpenViX, OpenBH, teamBlue, OpenHDF, OpenDroid and VTi.
+
+## Remove
+
+Choose another skin first, restart the GUI, then:
+
+```
+opkg remove enigma2-plugin-skins-tivinova
+dpkg -r enigma2-plugin-skins-tivinova      # images with dpkg
+```
+
+## Credits and licence
+
+Skin and code: GPL-2.0-or-later. Fonts keep their own licences.
+Based on the structure of Aglare-FHD by MNASR, with thanks to Lululla, Madhouse, digiteng, kitte888 and kiddac.
+Details are in `Legal/NOTICE.txt` inside the package.
+
+This product uses the TMDB API but is not endorsed or certified by TMDB.
