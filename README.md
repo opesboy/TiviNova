@@ -22,6 +22,10 @@ Then choose **TiviNova** in the skin settings of the receiver and restart the GU
 - **Movies & Series on TV**: what is on now and in the coming days on your bouquet, with pictures, rating and search in the guide
 - Repeats, record timers for one programme or a whole series, recordings with posters
 - Posters, backdrops and title logos for the programmes of the guide, Arabic and English
+- HD skins with their own light pictures for weak receivers
+- Posters and backdrops on or off, together or one by one
+- Movies & Series on TV on or off in the menus
+- 2560x1440 for the pages of DreamOS too
 - Pictures of their own for sports and Holy Quran channels
 - Trailers (with TiviMate E2)
 - Weather and a skin for the front display
