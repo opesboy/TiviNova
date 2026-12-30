@@ -26,6 +26,7 @@ Then choose **TiviNova** in the skin settings of the receiver and restart the GU
 - Posters and backdrops on or off, together or one by one
 - Movies & Series on TV on or off in the menus
 - 2560x1440 for the pages of DreamOS too
+- Encryption, picture and sound of the channel in every InfoBar
 - Pictures of their own for sports and Holy Quran channels
 - Trailers (with TiviMate E2)
 - Weather and a skin for the front display
