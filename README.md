@@ -28,6 +28,8 @@ Then choose **TiviNova** in the skin settings of the receiver and restart the GU
 - 2560x1440 for the pages of DreamOS too
 - Weather beside the clock in five styles: ring, icon, pill, bar, long bar (Studio > Weather), right or left, always or for some seconds
 - Clock designs: ring, hands, flip, large, calendar; right or left
+- Running text in the InfoBar: what the programme is about
+- Plugin browser icons: one style, mixed or original
 - 16 ready colour mixes, colours for the accent, names and titles, headings, bars and surfaces
 - Satellite and frequency of the channel in every InfoBar and channel list
 - Weather: temperature, lowest and highest of the day, humidity and wind

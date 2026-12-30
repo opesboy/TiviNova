@@ -1,6 +1,6 @@
 {
-  "version": "1.0.11",
-  "size": 16707888,
-  "sha256": "20a9b87e8e29891ef445868baf261bb9a8203669655f38eb0804da0dffce05f1",
-  "notes": "New: 16 more colours for the accent, the texts and the surfaces, 16 ready mixes, a colour for names and titles; fonts Cairo, Tajawal, Roboto and Montserrat; the white InfoBars with transparency; the OpesBoy InfoBar takes the accent colour; five clock designs and five weather styles, right or left; title logos in every InfoBar; long texts move; Settings with TMDb key in Studio. Also: satellite and frequency; Movies and Series on TV; HD skins; DreamOS."
+  "version": "1.0.12",
+  "size": 17235866,
+  "sha256": "bd5aacef334b3a91c88494341eb89bf8e374dfef44d278d72f11ad1e52f3107a",
+  "notes": "New: the icons of the plugin browser in one style, mixed or original (Studio > Settings); a clear selection in the package, tuner and system lists of every image; running text in the InfoBar; tuner and sound information on DreamOS. Also: five clock designs and five weather styles, right or left; title logos in every InfoBar; long texts move; 16 accent colours and 16 ready mixes; more fonts; Movies and Series on TV; HD, Full HD and WQHD; DreamOS."
 }
