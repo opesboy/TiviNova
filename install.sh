@@ -1,11 +1,11 @@
 #!/bin/sh
-# TiviNova Installer - Version 1.0.5 (Python 3 + Python 2.7)
-VERSION='1.0.5'
+# TiviNova Installer - Version 1.0.6 (Python 3 + Python 2.7)
+VERSION='1.0.6'
 BASE='https://raw.githubusercontent.com/opesboy/TiviNova/main'
-FILE='enigma2-plugin-skins-tivinova_1.0.5_all.ipk'
-DEB='enigma2-plugin-skins-tivinova_1.0.5_all.deb'
+FILE='enigma2-plugin-skins-tivinova_1.0.6_all.ipk'
+DEB='enigma2-plugin-skins-tivinova_1.0.6_all.deb'
 PKG_NAME='enigma2-plugin-skins-tivinova'
-SHA256='b2321cccd851fa0ea9146b76d14279759cd5723c5ee2fc492824fd6114e67d46'
+SHA256='c03122395c6d372c0e401383cecaef7354d67f2dfadda3ca363ec38d9e9e0916'
 NEED_KB=26000
 ok() { echo "[ OK ] $*"; }
 info() { echo "[ .. ] $*"; }
@@ -14,7 +14,7 @@ fail() { echo "[FAIL] $*" >&2; exit 1; }
 cat <<'BANNER'
 ----------------------------------------------------------------
                     TiviNova - online installer
-                         Version 1.0.5
+                         Version 1.0.6
 ----------------------------------------------------------------
 BANNER
 IMAGE=''
