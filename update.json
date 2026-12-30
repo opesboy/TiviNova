@@ -1,6 +1,6 @@
 {
-  "version": "1.0.10",
-  "size": 15747874,
-  "sha256": "7e5c6a94f80745b083fa3d7ad83d50ee7d80c6b0fd85a510a01dad701ccca3c5",
-  "notes": "New: satellite and frequency of the channel in every InfoBar and channel list; weather with lowest and highest temperature, humidity and wind; designs and updates from memory cards; for DreamOS: title, poster and backdrop on the INFO page, larger letters in the lists, update from Studio; support for images with a plugin browser grid of their own. Also: encryption in every InfoBar; Movies and Series on TV; HD skins for weak receivers."
+  "version": "1.0.11",
+  "size": 16707888,
+  "sha256": "20a9b87e8e29891ef445868baf261bb9a8203669655f38eb0804da0dffce05f1",
+  "notes": "New: 16 more colours for the accent, the texts and the surfaces, 16 ready mixes, a colour for names and titles; fonts Cairo, Tajawal, Roboto and Montserrat; the white InfoBars with transparency; the OpesBoy InfoBar takes the accent colour; five clock designs and five weather styles, right or left; title logos in every InfoBar; long texts move; Settings with TMDb key in Studio. Also: satellite and frequency; Movies and Series on TV; HD skins; DreamOS."
 }

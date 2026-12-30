@@ -17,7 +17,7 @@ Then choose **TiviNova** in the skin settings of the receiver and restart the GU
 
 - **TiviNova Studio**: choose every part of the skin with a preview
   - 14 info bars, 11 channel lists, 4 menus, 7 plugin browsers, 6 detail screens, 5 volume displays
-  - 5 Arabic and 6 English fonts, colours, clocks, live TV window
+  - 7 Arabic and 8 English fonts, colours, clocks, live TV window
   - save your own designs
 - **Movies & Series on TV**: what is on now and in the coming days on your bouquet, with pictures, rating and search in the guide
 - Repeats, record timers for one programme or a whole series, recordings with posters
@@ -26,6 +26,9 @@ Then choose **TiviNova** in the skin settings of the receiver and restart the GU
 - Posters and backdrops on or off, together or one by one
 - Movies & Series on TV on or off in the menus
 - 2560x1440 for the pages of DreamOS too
+- Weather beside the clock in five styles: ring, icon, pill, bar, long bar (Studio > Weather), right or left, always or for some seconds
+- Clock designs: ring, hands, flip, large, calendar; right or left
+- 16 ready colour mixes, colours for the accent, names and titles, headings, bars and surfaces
 - Satellite and frequency of the channel in every InfoBar and channel list
 - Weather: temperature, lowest and highest of the day, humidity and wind
 - Support for images with a plugin browser grid of their own
