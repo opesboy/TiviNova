@@ -1,6 +1,6 @@
 {
-  "version": "1.0.9",
-  "size": 15741752,
-  "sha256": "7c518a5272f6cb469e0fabd53e04de62c40b5e48c6691d70ace7926df59133e4",
-  "notes": "New: the encryption of the channel (Nagra, Irdeto, Viaccess, Conax ...) in every InfoBar; picture and sound also in Atlas and Slim. All colours can be saved with every shape. Menu entry for DreamOS with every skin. Also: Movies and Series on TV with posters, trailers, repeats and record timers; HD skins with light pictures for weak receivers; posters and backdrops on or off; 2560x1440 on DreamOS; my designs, weather, front display skin."
+  "version": "1.0.10",
+  "size": 15747874,
+  "sha256": "7e5c6a94f80745b083fa3d7ad83d50ee7d80c6b0fd85a510a01dad701ccca3c5",
+  "notes": "New: satellite and frequency of the channel in every InfoBar and channel list; weather with lowest and highest temperature, humidity and wind; designs and updates from memory cards; for DreamOS: title, poster and backdrop on the INFO page, larger letters in the lists, update from Studio; support for images with a plugin browser grid of their own. Also: encryption in every InfoBar; Movies and Series on TV; HD skins for weak receivers."
 }
