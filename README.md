@@ -28,6 +28,7 @@ Then choose **TiviNova** in the skin settings of the receiver and restart the GU
 - 2560x1440 for the pages of DreamOS too
 - Weather beside the clock in five styles: ring, icon, pill, bar, long bar (Studio > Weather), right or left, always or for some seconds
 - Clock designs: ring, hands, flip, large, calendar; right or left
+- Art for the programmes of Arab channels: dubbed series, English names of Arabic works, film titles in Arabic letters
 - TiviNova on the front display, from 240 x 80 on, also with DreamOS
 - Your own TMDb key from a file: /etc/enigma2/tivinova_tmdb.txt
 - Running text in the InfoBar: what the programme is about
