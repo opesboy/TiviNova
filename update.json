@@ -1,6 +1,6 @@
 {
-  "version": "1.0.14",
-  "size": 17390074,
-  "sha256": "15a39629aacb00d4b196591f9e81e5165c0de0cbdbbb8ca8ad6bf10dfd81185f",
-  "notes": "New: posters and backdrops for many more programmes of the Arab channels: dubbed series, English names, talk shows, films in Arabic letters; a picture for the news; recordings with poster and backdrop, EXIT leaves the player at once. Also: WQHD on Dream One and Two with DreamOS; TiviNova on the front display from 240 x 80 on; FTA in the InfoBar; your own TMDb key from /etc/enigma2/tivinova_tmdb.txt; running text; five clock designs and five weather styles; 32 background colours, 24 ready mixes; Movies and Series on TV; HD, Full HD and WQHD."
+  "version": "1.0.15",
+  "size": 17785512,
+  "sha256": "3227e11d9723efb9e20517f769a58e3258022025379b57c993ec00b5252b0de4",
+  "notes": "New: posters and backdrops for many more programmes of the Arab channels: dubbed series, English names, talk shows, films in Arabic letters; a picture for the news; recordings with poster and backdrop, EXIT leaves the player at once; every OpenPLi screen in the design of this skin, picture guide, keyboard and IMDb included; sharper letters over the picture, title logo above the bar if you like; a keyboard of its own on every image, in 40 languages and in the look of your menu style and colours, that keeps your words and offers titles while you type; the menus of the skin in 14 languages. The picon of the channel in every InfoBar. Also: WQHD on Dream One, Two, DM900 and DM920 with DreamOS; TiviNova on the front display from 240 x 80 on; FTA in the InfoBar; your own TMDb key from /etc/enigma2/tivinova_tmdb.txt; running text; five clock designs and five weather styles; 32 background colours, 24 ready mixes; Movies and Series on TV; HD, Full HD and WQHD."
 }
