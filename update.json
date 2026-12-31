@@ -1,6 +1,6 @@
 {
-  "version": "1.0.12",
-  "size": 17235866,
-  "sha256": "bd5aacef334b3a91c88494341eb89bf8e374dfef44d278d72f11ad1e52f3107a",
-  "notes": "New: the icons of the plugin browser in one style, mixed or original (Studio > Settings); a clear selection in the package, tuner and system lists of every image; running text in the InfoBar; tuner and sound information on DreamOS. Also: five clock designs and five weather styles, right or left; title logos in every InfoBar; long texts move; 16 accent colours and 16 ready mixes; more fonts; Movies and Series on TV; HD, Full HD and WQHD; DreamOS."
+  "version": "1.0.13",
+  "size": 17321714,
+  "sha256": "2c1de192085c0a8d23b1bb1e05ffcba556b2a1bfc44f5ca8c72666edb3624967",
+  "notes": "New: WQHD on every Dream One and Two with DreamOS; TiviNova on the front display from 240 x 80 on (Studio > Settings > Front display); FTA in the InfoBar for free channels; your own TMDb key from the file /etc/enigma2/tivinova_tmdb.txt. Also: running text in the InfoBar; plugin icons in one style, mixed or original; five clock designs and five weather styles; title logos in every InfoBar; more colours with white, 32 background colours, 24 ready mixes; Movies and Series on TV; HD, Full HD and WQHD; DreamOS."
 }
