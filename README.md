@@ -42,7 +42,10 @@ Then choose **TiviNova** in the skin settings of the receiver and restart the GU
 - Trailers (with TiviMate E2)
 - Weather and a skin for the front display
 - Online update from inside the skin
-- Interface in English and Arabic
+- A keyboard of its own in 40 languages: keeps your words, suggests titles
+- Posters of their own for the talk shows and programmes of Arab channels
+- TMDb language of your choice: for the search, the posters, logos and descriptions
+- Interface in 14 languages
 
 ## Images
 
