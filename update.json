@@ -1,6 +1,6 @@
 {
-  "version": "1.0.16",
-  "size": 18047914,
-  "sha256": "a1ae64650405b30c18c40b4083462d62dd9ed0a673048795160a1a1eeeee754b",
-  "notes": "New: posters of their own for the talk shows and programmes of the Arab channels; the description of a programme in the TMDb language chosen in the settings; the title logo of the next programme on the Ticket InfoBar; a long running text runs smoothly on every receiver; lighter pages for HD receivers; the language of TMDb to choose in the settings, 45 at once and all others behind them; the settings show whether your own TMDb key is in use. Also: posters and backdrops for many more programmes of the Arab channels: dubbed series, English names, talk shows, films in Arabic letters; a picture for the news; recordings with poster and backdrop, EXIT leaves the player at once; every OpenPLi screen in the design of this skin, picture guide, keyboard and IMDb included; sharper letters over the picture, title logo above the bar if you like; a keyboard of its own on every image, in 40 languages and in the look of your menu style and colours, that keeps your words and offers titles while you type; the menus of the skin in 14 languages. The picon of the channel in every InfoBar. Also: WQHD on Dream One, Two, DM900 and DM920 with DreamOS; TiviNova on the front display from 240 x 80 on; FTA in the InfoBar; your own TMDb key from /etc/enigma2/tivinova_tmdb.txt; running text; five clock designs and five weather styles; 32 background colours, 24 ready mixes; Movies and Series on TV; HD, Full HD and WQHD."
+  "version": "1.0.17",
+  "size": 19382524,
+  "sha256": "aec5935a4987884eef233a62286733c86469a58c81f42abc0c806f8ef6bff59a",
+  "notes": "New: TiviNova Studio in a new design, five sections, larger previews; your own picture or one from the image search as poster or backdrop; 10 Arabic and 12 English fonts; on IPTV the download speed in five styles; colours for the SNR and AGC bars, also in spectrum; six looks for the front display; your own TMDb, OMDb and TheTVDB keys from a text file on HDD, USB or in /tmp; support for HD Satelit; AutoBackup of OpenPLi in the design of the skin. HD, Full HD and WQHD."
 }
