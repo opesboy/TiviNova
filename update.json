@@ -1,6 +1,6 @@
 {
-  "version": "1.0.17",
-  "size": 19382524,
-  "sha256": "aec5935a4987884eef233a62286733c86469a58c81f42abc0c806f8ef6bff59a",
-  "notes": "New: TiviNova Studio in a new design, five sections, larger previews; your own picture or one from the image search as poster or backdrop; 10 Arabic and 12 English fonts; on IPTV the download speed in five styles; colours for the SNR and AGC bars, also in spectrum; six looks for the front display; your own TMDb, OMDb and TheTVDB keys from a text file on HDD, USB or in /tmp; support for HD Satelit; AutoBackup of OpenPLi in the design of the skin. HD, Full HD and WQHD."
+  "version": "1.0.18",
+  "size": 19385970,
+  "sha256": "d0cf0c6a56298ca3b34f3ff2dcf17170ba9609e977d7cdad12783a46ed1f1870",
+  "notes": "New: TiviNova Studio in a new design, five sections, larger previews; your own picture or one from the image search as poster or backdrop; 10 Arabic and 12 English fonts; on IPTV the download speed in five styles; colours for the SNR and AGC bars, also in spectrum; six looks for the front display, with poster or backdrop; your own TMDb, OMDb and TheTVDB keys from a text file on HDD, USB or in /tmp; support for HD Satelit; AutoBackup of OpenPLi in the design of the skin. HD, Full HD and WQHD."
 }
